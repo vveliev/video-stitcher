@@ -13,8 +13,9 @@ __pycache__/
 .vscode/
 .idea/
 
-# Claude Code
-.claude/
+# Claude Code (local state stays ignored; shared settings are tracked)
+.claude/*
+!.claude/settings.json
 
 # Cargo local config
 .cargo/
