@@ -13,8 +13,11 @@ __pycache__/
 .vscode/
 .idea/
 
-# Claude Code
+# Claude Code runtime state; keep shared settings in version control.
 .claude/
+!.claude/
+.claude/*
+!.claude/settings.json
 
 # Cargo local config
 .cargo/
